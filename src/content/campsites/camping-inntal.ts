@@ -38,7 +38,7 @@ const campingInntal: CampsiteConfig = {
     {
       title: "Seit über 50 Jahren",
       text: "Familie Brugger führt den Platz persönlich — hier wird aus Gästen über die Jahre Stammpublikum.",
-      image: { src: `${IMG}/pillar-haus.webp`, alt: "Hauptgebäude von Camping Inntal vor der Tiroler Bergwelt" },
+      image: { src: `${IMG}/pillar-haus.webp`, alt: "Haupthaus von Camping Inntal mit Bergpanorama im Sommer" },
     },
   ],
 
@@ -61,7 +61,7 @@ const campingInntal: CampsiteConfig = {
   awards: [],
 
   hero: {
-    aerial: { src: `${IMG}/hero-luftaufnahme.webp`, alt: "Luftaufnahme von Camping Inntal am Fuße des Rofangebirges" },
+    aerial: { src: `${IMG}/hero-luftaufnahme.webp`, alt: "Drohnenaufnahme von Camping Inntal mit Blick auf das Rofangebirge und die Tiroler Bergwelt" },
   },
 
   breather: {
@@ -102,7 +102,7 @@ const campingInntal: CampsiteConfig = {
       {
         title: "Rezeption & Infopoint",
         text: "An der Rezeption gibt es die Achensee-Card, Ausflugstipps und den E-Bike-Verleih — WLAN 5G ist gratis am Platz.",
-        image: { src: `${IMG}/feature-rezeption.webp`, alt: "Rezeption mit Infopoint auf Camping Inntal" },
+        image: { src: `${IMG}/feature-rezeption.webp`, alt: "Moderne Rezeption von Camping Inntal mit rustikaler Holzverkleidung" },
       },
     ],
   },
@@ -184,7 +184,7 @@ const campingInntal: CampsiteConfig = {
     moreCount: 30,
     images: [
       { src: `${IMG}/gallery-1.webp`, alt: "Wohnwagen auf der Wiese von Camping Inntal mit Bergblick" },
-      { src: `${IMG}/gallery-2.webp`, alt: "Zelt vor dem Haupthaus von Camping Inntal" },
+      { src: `${IMG}/gallery-2.webp`, alt: "Terrasse und Pool von Camping Inntal mit Blick auf das Rofangebirge" },
       { src: `${IMG}/gallery-3.webp`, alt: "Hauptgebäude von Camping Inntal in der Abenddämmerung" },
       { src: `${IMG}/gallery-4.webp`, alt: "Ruhebereich im Wellnessbereich von Camping Inntal" },
     ],
